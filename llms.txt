@@ -27,13 +27,18 @@ in development).
   German, Portuguese, Japanese, Chinese, Swedish, Dutch, Korean), selectable
   currency & market so price estimates match where you are, adjustable value
   thresholds, and a choice of 1–5, 1–10, or 1–20 rating scales.
+- Taste profile: a short tasting game learns the user's wine style. Scanned
+  lists can then be sorted For You with a reason for each match, and bottle
+  scans, food pairing and Ask PocSomm take the user's taste into account. The
+  profile is stored on the device and can be edited or reset in Settings.
 - History: every scan is saved on the device; wines can be rated and revisited.
 
 ## Pricing
 
 - Free to download, with starter credits included.
 - Each scan costs a credit or two depending on size; larger imports cost more.
-- Top up with one-time credit packs (in-app purchase). No subscription, no
+- Top up with one-time credit packs (in-app purchase), from $1.99 for 6
+  credits to $19.99 for 150. No subscription, no
   account, and credits never expire.
 
 ## Privacy
