@@ -466,6 +466,70 @@
             h2 { font-size: 1.6rem; }
             .logo { width: 96px; height: 96px; border-radius: 22px; }
         }
+        /* ===== Home page layout (1.2.0 redesign) ===== */
+        .wrap { max-width: 1080px; }
+        .hero2 { max-width: 1080px; margin: 0 auto; padding: 64px 24px 24px; display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 32px; align-items: center; }
+        .hero2 .brandline { display: block; font-size: 0.95rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 14px; }
+        .hero2 h1 { font-family: "New York", "Iowan Old Style", Georgia, serif; font-size: 3.3rem; line-height: 1.08; letter-spacing: -0.02em; margin-bottom: 18px; }
+        .hero2 .lede { font-size: 1.15rem; color: #4A4A4A; max-width: 30em; margin-bottom: 26px; }
+        .hero2 .store-cta { align-items: flex-start; }
+        .hero2 .assure { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 18px; font-size: 0.92rem; color: var(--burgundy-light); font-weight: 600; }
+        .hero2 .assure span::before { content: "\2713"; color: var(--gold); margin-right: 6px; }
+        .duo { position: relative; height: 560px; }
+        .duo .phone { position: absolute; width: 250px; max-width: none; }
+        .duo .phone.back { right: 6%; top: 44px; transform: rotate(5deg); opacity: 0.96; }
+        .duo .phone.front { left: 8%; top: 0; transform: rotate(-3deg); z-index: 2; box-shadow: 0 24px 60px rgba(115, 13, 38, 0.28); }
+        .facts { max-width: 1080px; margin: 8px auto 0; padding: 0 24px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+        .fact { background: var(--card); border-radius: 16px; padding: 16px 18px; box-shadow: 0 2px 12px rgba(0,0,0,0.05); }
+        .fact b { display: block; color: var(--burgundy); font-size: 1.05rem; }
+        .fact span { color: var(--muted); font-size: 0.86rem; }
+        .bento { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        .tile { background: var(--card); border-radius: 24px; padding: 28px 26px 0; box-shadow: 0 2px 16px rgba(0,0,0,0.06); display: flex; flex-direction: column; overflow: hidden; }
+        .tile.wine { background: linear-gradient(160deg, #8F1A33, #5A0A1E); }
+        .tile.wine h3, .tile.wine p { color: #fff; } .tile.wine .kicker { color: #E9CFA0; }
+        .tile .kicker { color: var(--gold); font-weight: 700; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 8px; }
+        .tile h3 { font-family: "New York", "Iowan Old Style", Georgia, serif; color: var(--burgundy); font-size: 1.5rem; line-height: 1.2; margin-bottom: 10px; }
+        .tile p { color: #4A4A4A; font-size: 0.97rem; margin-bottom: 22px; }
+        .tile .crop { margin: auto auto 0; width: 240px; max-width: 88%; height: 330px; border: 7px solid #1c1c1c; border-bottom: 0; border-radius: 34px 34px 0 0; overflow: hidden; background: #1c1c1c; }
+        .tile .crop img { display: block; width: 100%; }
+        .tile .crop.low img { margin-top: -62%; }
+        .more { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 20px; }
+        .tabs { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin: 0 auto 22px; }
+        .tabs button { font: inherit; font-weight: 600; font-size: 0.93rem; color: var(--burgundy); background: var(--card); border: 1px solid rgba(115,13,38,0.18); border-radius: 999px; padding: 9px 18px; cursor: pointer; }
+        .tabs button[aria-selected="true"] { background: var(--burgundy); color: #F3DDB0; border-color: var(--burgundy); }
+        .walkpane[hidden] { display: none; }
+        .walkpane .walk { justify-content: safe center; }
+        .packs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; max-width: 860px; margin: 0 auto 22px; }
+        .pack { background: var(--card); border-radius: 18px; padding: 20px 16px; text-align: center; box-shadow: 0 2px 12px rgba(0,0,0,0.05); border: 2px solid transparent; }
+        .pack.pop { border-color: var(--gold); }
+        .pack .nm { font-family: "New York", "Iowan Old Style", Georgia, serif; font-weight: 700; color: var(--burgundy); font-size: 1.08rem; }
+        .pack .cr { color: var(--muted); font-size: 0.88rem; margin: 2px 0 10px; }
+        .pack .pr { color: var(--burgundy); font-weight: 700; font-size: 1.35rem; }
+        .pack .tag { display: inline-block; background: var(--gold); color: #fff; font-size: 0.68rem; font-weight: 700; border-radius: 6px; padding: 2px 7px; margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.05em; }
+        .guidegrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+        .guide { display: block; background: var(--card); border-radius: 16px; padding: 20px 18px; text-decoration: none; box-shadow: 0 2px 12px rgba(0,0,0,0.05); border: 1px solid transparent; }
+        .guide:hover { border-color: var(--gold); }
+        .guide b { display: block; color: var(--burgundy); font-size: 1rem; line-height: 1.3; margin-bottom: 6px; }
+        .guide span { color: var(--muted); font-size: 0.88rem; }
+        @media (max-width: 860px) { .guidegrid { grid-template-columns: 1fr; } }
+        .cta-band { text-align: center; padding: 56px 24px; background: linear-gradient(160deg, #8F1A33, #5A0A1E); }
+        .cta-band h2 { color: #fff; font-family: "New York", "Iowan Old Style", Georgia, serif; }
+        .cta-band p { color: #E9CFA0; margin-bottom: 22px; }
+        .cta-band .store-cta { align-items: center; }
+        @media (max-width: 860px) {
+            .hero2 { grid-template-columns: 1fr; padding-top: 40px; text-align: center; gap: 12px; }
+            .hero2 h1 { font-size: 2.35rem; }
+            .hero2 .lede { margin-left: auto; margin-right: auto; }
+            .hero2 .store-cta { align-items: center; } .hero2 .assure { justify-content: center; }
+            .duo { height: 430px; max-width: 360px; width: 100%; margin: 18px auto 0; }
+            .duo .phone { width: 190px; } .duo .phone.front { left: 2%; } .duo .phone.back { right: 2%; top: 34px; }
+            .facts { grid-template-columns: repeat(2, 1fr); }
+            .bento, .more { grid-template-columns: 1fr; }
+            .packs { grid-template-columns: repeat(2, 1fr); }
+            .tabs { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; padding: 0 24px 4px; }
+            .tabs button { flex: 0 0 auto; }
+            .walkpane .walk { justify-content: flex-start; }
+        }
     </style>
 </head>
 <body>
@@ -473,8 +537,8 @@
     <nav class="top">
         <div class="inner">
             <a href="#top" class="brand">PocSomm</a>
-            <a href="#how" class="link" data-i18n="nav.how">How it works</a>
             <a href="#features" class="link" data-i18n="nav.features">Features</a>
+            <a href="#how" class="link" data-i18n="nav.how">How it works</a>
             <a href="#pricing" class="link" data-i18n="nav.pricing">Pricing</a>
             <a href="#faq" class="link" data-i18n="nav.faq">FAQ</a>
             <a href="#about" class="link" data-i18n="nav.about">About</a>
@@ -491,25 +555,65 @@
     </nav>
 
     <!-- ===== Hero ===== -->
-    <header class="hero" id="top">
-        <img src="logo.png" alt="PocSomm" class="logo">
-        <h1>PocSomm <span class="tagline" data-i18n="hero.tagline">Wine Pairing &amp; Prices</span></h1>
-        <p class="description" data-i18n="hero.desc">
-            PocSomm puts expert wine knowledge in your pocket. Scan a restaurant wine list to instantly see
-            retail prices, critic ratings, and value assessments. Photograph a bottle label for tasting notes.
-            Match wines to your dinner with AI-powered food pairing. Explore grape varieties and get
-            wine suggestions for tonight's meal — all from your iPhone.
-        </p>
-        <div class="store-cta">
-            <a href="https://apps.apple.com/app/id6760143052" class="appstore-badge" target="_blank" rel="noopener">
-                <img src="app-store-badge.svg" alt="Download on the App Store">
-            </a>
-            <p class="android-soon" data-i18n="hero.androidSoon">Soon available on Android</p>
+    <header class="hero2" id="top">
+        <div>
+            <h1><span class="brandline">PocSomm · <span data-i18n="hero.tagline">Wine Pairing &amp; Prices</span></span><span data-i18n="v2.h1">Know which bottle is worth it, before you order.</span></h1>
+            <p class="lede" data-i18n="v2.lede">Point your iPhone at a restaurant wine list. PocSomm shows what every wine costs in a shop, which ones are fairly priced, and which suit your taste and your meal.</p>
+            <div class="store-cta">
+                <a href="https://apps.apple.com/app/id6760143052" class="appstore-badge" target="_blank" rel="noopener"><img src="app-store-badge.svg" alt="Download on the App Store"></a>
+            </div>
+            <div class="assure"><span data-i18n="v2.a1">Free to start</span><span data-i18n="v2.a2">No account</span><span data-i18n="v2.a3">No subscription</span></div>
+        </div>
+        <div class="duo" aria-hidden="true">
+            <div class="phone back"><img src="screenshots/taste-profile.png" alt=""></div>
+            <div class="phone front"><img src="screenshots/wl-best-values.png" alt=""></div>
         </div>
     </header>
 
+    <div class="facts">
+        <div class="fact"><b data-i18n="v2.f1b">Every wine priced</b><span data-i18n="v2.f1s">Shop price and markup for the whole list</span></div>
+        <div class="fact"><b data-i18n="v2.f2b">Sorted for you</b><span data-i18n="v2.f2s">A taste profile that learns what you like</span></div>
+        <div class="fact"><b data-i18n="more.m3h">11 languages</b><span data-i18n="v2.f3s">Prices in your own market and currency</span></div>
+        <div class="fact"><b data-i18n="v2.f4b">Private</b><span data-i18n="v2.f4s">No account, no ads, data stays on your phone</span></div>
+    </div>
+
+    <!-- ===== What it does ===== -->
+    <section id="features">
+        <div class="wrap">
+            <p class="eyebrow" data-i18n="v2.w.eyebrow">What it does</p>
+            <h2 data-i18n="v2.w.h2">Three questions, answered at the table</h2>
+            <p class="section-sub" data-i18n="v2.w.sub">Is it worth the price? Will I like it? Does it go with what we ordered?</p>
+            <div class="bento">
+                <div class="tile">
+                    <p class="kicker" data-i18n="v2.t1k">Value</p>
+                    <h3 data-i18n="v2.t1h">See what every bottle is worth</h3>
+                    <p data-i18n="v2.t1p">Each wine gets its markup and a verdict: Great Value, Fair Price or High Markup. The best values on the list are picked out for you.</p>
+                    <div class="crop"><img src="screenshots/wl-best-values.png" alt="Best values on a scanned wine list in PocSomm"></div>
+                </div>
+                <div class="tile wine">
+                    <p class="kicker" data-i18n="v2.t2k">Your taste</p>
+                    <h3 data-i18n="v2.t2h">A wine list sorted for you</h3>
+                    <p data-i18n="v2.t2p">Play a quick tasting game to find your wine style. Then sort any list For You and see why each wine matches.</p>
+                    <div class="crop low"><img src="screenshots/taste-foryou.png" alt="A wine list sorted by personal taste in PocSomm"></div>
+                </div>
+                <div class="tile">
+                    <p class="kicker" data-i18n="v2.t3k">Food pairing</p>
+                    <h3 data-i18n="fp.h">Match the wine to your meal</h3>
+                    <p data-i18n="v2.t3p">Photograph the menu, pick your dishes, scan the wine list. Every wine is ranked by how well it goes with your food, with the reason.</p>
+                    <div class="crop"><img src="screenshots/fp-match.png" alt="Wines ranked by how well they pair with the chosen dishes"></div>
+                </div>
+            </div>
+            <div class="more">
+                <div class="mini"><div class="ic">&#127870;</div><h4 data-i18n="v2.m1h">Scan a bottle</h4><p data-i18n="v2.m1p">Tasting notes, food pairings, serving and cellaring advice from a photo of the label.</p></div>
+                <div class="mini"><div class="ic">&#128196;</div><h4 data-i18n="v2.m2h">Plan ahead</h4><p data-i18n="v2.m2p">Import a restaurant's list as a PDF, photos or a link before you go.</p></div>
+                <div class="mini"><div class="ic">&#128172;</div><h4>Ask PocSomm</h4><p data-i18n="v2.m3p">Describe tonight's dish or paste a recipe link and get wine suggestions.</p></div>
+                <div class="mini"><div class="ic">&#127815;</div><h4 data-i18n="v2.m4h">Grape encyclopedia</h4><p data-i18n="v2.m4p">Body, acidity and flavors for hundreds of grape varieties.</p></div>
+            </div>
+        </div>
+    </section>
+
     <!-- ===== How it works ===== -->
-    <section id="how">
+    <section id="how" class="alt">
         <div class="wrap">
             <p class="eyebrow" data-i18n="how.eyebrow">How it works</p>
             <h2 data-i18n="how.h2">From photo to perfect pour in seconds</h2>
@@ -534,154 +638,15 @@
         </div>
     </section>
 
-    <!-- ===== Features (deep dive) ===== -->
-    <section id="features" class="alt">
-        <div class="wrap">
-            <p class="eyebrow" data-i18n="feat.eyebrow">What you can do</p>
-            <h2 data-i18n="feat.h2">Everything a sommelier does, in your pocket</h2>
-            <p class="section-sub" style="margin-bottom:48px;" data-i18n="feat.sub">Four ways to make sense of any wine, anywhere.</p>
-
-            <!-- Wine list -->
-            <div class="feature-row">
-                <div class="copy">
-                    <p class="kicker" data-i18n="wl.kicker">Scan a wine list</p>
-                    <h3 data-i18n="wl.h">See the smart picks before you order</h3>
-                    <p data-i18n="wl.p">Snap any restaurant wine list and PocSomm prices every bottle for you.</p>
-                    <ul>
-                        <li data-i18n="wl.li1">Estimated retail price for each wine</li>
-                        <li data-i18n="wl.li2">Value labels: Great value, Fair price, or High markup</li>
-                        <li data-i18n="wl.li3">Critic ratings when available</li>
-                        <li data-i18n="wl.li4">Knows the difference between by-the-glass and by-the-bottle</li>
-                    </ul>
-                </div>
-                <div class="phone">
-                    <img src="screenshots/wl-best-values.png" alt="PocSomm wine list scan results with the best values on the list and a value label on every wine"
-                         onerror="this.parentNode.innerHTML='&lt;div class=&quot;placeholder&quot;&gt;Wine list scan &mdash; results with value labels&lt;/div&gt;'">
-                </div>
-            </div>
-
-            <!-- Bottle -->
-            <div class="feature-row reverse">
-                <div class="copy">
-                    <p class="kicker" data-i18n="bo.kicker">Scan a bottle</p>
-                    <h3 data-i18n="bo.h">Know any bottle at a glance</h3>
-                    <p data-i18n="bo.p">Point your camera at a label for an instant, plain-language profile of how the wine tastes and what to eat with it.</p>
-                    <ul>
-                        <li data-i18n="bo.li1">Quick tasting snapshot — flavor, body, and feel</li>
-                        <li data-i18n="bo.li2">Tap for full sommelier notes: nose, palate, finish</li>
-                        <li data-i18n="bo.li3">Serving temperature, decanting, and cellaring tips</li>
-                    </ul>
-                </div>
-                <div class="phone">
-                    <img src="screenshots/bottle-details.png" alt="PocSomm bottle detail with tasting notes"
-                         onerror="this.parentNode.innerHTML='&lt;div class=&quot;placeholder&quot;&gt;Bottle scan &mdash; wine detail with tasting notes&lt;/div&gt;'">
-                </div>
-            </div>
-
-            <!-- Food pairing -->
-            <div class="feature-row">
-                <div class="copy">
-                    <p class="kicker" data-i18n="fp.kicker">Food pairing</p>
-                    <h3 data-i18n="fp.h">Match the wine to your meal</h3>
-                    <p data-i18n="fp.p">Photograph the menu, choose your dishes, then scan the wine list. PocSomm ranks every wine by how well it pairs with what you're eating.</p>
-                    <ul>
-                        <li data-i18n="fp.li1">A clear match percentage for each wine</li>
-                        <li data-i18n="fp.li2">The reasoning behind every pairing</li>
-                        <li data-i18n="fp.li3">Works across the whole table's order</li>
-                    </ul>
-                </div>
-                <div class="phone">
-                    <img src="screenshots/fp-match.png" alt="PocSomm food pairing results with match percentages"
-                         onerror="this.parentNode.innerHTML='&lt;div class=&quot;placeholder&quot;&gt;Food pairing &mdash; matched wines with % scores&lt;/div&gt;'">
-                </div>
-            </div>
-
-            <!-- Import a wine list -->
-            <div class="feature-row reverse">
-                <div class="copy">
-                    <p class="kicker" data-i18n="imp.kicker">Import a wine list</p>
-                    <h3 data-i18n="imp.h">Study the list before you go</h3>
-                    <p data-i18n="imp.p">Going somewhere special? Import the restaurant&rsquo;s wine list in advance and arrive already knowing the smart picks.</p>
-                    <ul>
-                        <li data-i18n="imp.li1">Upload a PDF or photos, or paste a link to the list</li>
-                        <li data-i18n="imp.li2">Same retail prices, value labels, and ratings as a live scan</li>
-                        <li data-i18n="imp.li3">Add more pages anytime &mdash; everything merges into one list</li>
-                    </ul>
-                </div>
-                <div class="phone">
-                    <img src="screenshots/import.png" alt="PocSomm import wine list screen: PDF, photos, or link"
-                         onerror="this.parentNode.innerHTML='&lt;div class=&quot;placeholder&quot;&gt;Import &mdash; PDF, photos, or link&lt;/div&gt;'">
-                </div>
-            </div>
-
-            <!-- Ask PocSomm -->
-            <div class="feature-row">
-                <div class="copy">
-                    <p class="kicker" data-i18n="ask.kicker">Ask PocSomm</p>
-                    <h3 data-i18n="ask.h">A sommelier on call</h3>
-                    <p data-i18n="ask.p">Tell PocSomm what you&rsquo;re eating and get wine suggestions, or dive into the built-in grape encyclopedia.</p>
-                    <ul>
-                        <li data-i18n="ask.li1">Pairing by dish &mdash; &ldquo;We&rsquo;re having rib-eye tonight, what should we pour?&rdquo;</li>
-                        <li data-i18n="ask.liRecipe">Cooking at home? Paste a recipe link and get wines matched to the actual dish</li>
-                        <li data-i18n="ask.li2">Popular picks plus a few adventurous, off-the-beaten-path ideas</li>
-                        <li data-i18n="ask.li3">Grape profiles: flavors, key regions, and classic pairings</li>
-                    </ul>
-                </div>
-                <div class="phone">
-                    <img src="screenshots/sommelier.png" alt="PocSomm Ask PocSomm sommelier answer"
-                         onerror="this.parentNode.innerHTML='&lt;div class=&quot;placeholder&quot;&gt;Ask PocSomm &mdash; sommelier answer / grape detail&lt;/div&gt;'">
-                </div>
-            </div>
-
-            <!-- Taste profile -->
-            <div class="feature-row reverse">
-                <div class="copy">
-                    <p class="kicker" data-i18n="taste.kicker">Taste profile</p>
-                    <h3 data-i18n="taste.h">Wine lists sorted by your taste</h3>
-                    <p data-i18n="taste.p">Play a quick tasting game and PocSomm learns your wine style. Then sort any wine list you scan by how well each wine fits your taste.</p>
-                    <ul>
-                        <li data-i18n="taste.li1">A two-minute tasting game: say what you love, what&rsquo;s fine and what&rsquo;s not for you</li>
-                        <li data-i18n="taste.li2">Choose the <strong>For You</strong> sort and the wines closest to your taste move to the top, marked &ldquo;Your Style&rdquo;</li>
-                        <li data-i18n="taste.li5">Tap &ldquo;Why this match?&rdquo; for the match percentage and the reason</li>
-                        <li data-i18n="taste.li3">Bottle scans, food pairing and Ask PocSomm take your taste into account</li>
-                        <li data-i18n="taste.li4">Stored on your device; view, edit or reset it in Settings</li>
-                    </ul>
-                </div>
-                <div class="phone">
-                    <img src="screenshots/taste-card.png" alt="PocSomm tasting game: a Pinot Grigio card with Not for me, Fine and Love answers"
-                         onerror="this.parentNode.innerHTML='&lt;div class=&quot;placeholder&quot;&gt;Taste profile &mdash; tasting game&lt;/div&gt;'">
-                </div>
-            </div>
-
-            <!-- Settings -->
-            <div class="feature-row">
-                <div class="copy">
-                    <p class="kicker" data-i18n="set.kicker">Made for you</p>
-                    <h3 data-i18n="set.h">Tuned to where you&rsquo;re drinking</h3>
-                    <p data-i18n="set.p">Set your language and your local currency &amp; market so every price estimate makes sense in your world &mdash; &ldquo;350&rdquo; means something very different in USD than in SEK.</p>
-                    <ul>
-                        <li data-i18n="set.li1">11 languages, switchable any time</li>
-                        <li data-i18n="set.li2">Currency &amp; market for accurate local retail prices</li>
-                        <li data-i18n="set.li3">Dial in your own value thresholds &mdash; what counts as a great deal vs. a steep markup</li>
-                        <li data-i18n="set.li4">Pick a 1&ndash;5, 1&ndash;10, or 1&ndash;20 rating scale</li>
-                    </ul>
-                </div>
-                <div class="phone">
-                    <img src="screenshots/settings.png" alt="PocSomm settings: language, currency and market, value thresholds"
-                         onerror="this.parentNode.innerHTML='&lt;div class=&quot;placeholder&quot;&gt;Settings &mdash; language, currency &amp; value thresholds&lt;/div&gt;'">
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== Walkthrough ===== -->
+    <!-- ===== Walkthrough (one flow at a time) ===== -->
     <section id="walkthrough">
         <div class="wrap">
             <p class="eyebrow" data-i18n="walk.eyebrow">See it in action</p>
             <h2 data-i18n="walk.h2">Watch PocSomm work</h2>
-            <p class="section-sub" data-i18n="walk.sub">The flows you&rsquo;ll use most, from start to finish.</p>
-            <h3 class="walk-title" data-i18n="walk.t1">Scanning a wine list</h3>
+            <p class="section-sub" data-i18n="v2.walk.sub">Pick a flow and swipe through it.</p>
+            <div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-pane="0" data-i18n="v2.tab1">Wine list</button><button role="tab" aria-selected="false" data-pane="1" data-i18n="v2.tab2">Bottle</button><button role="tab" aria-selected="false" data-pane="2" data-i18n="v2.tab3">Food pairing</button><button role="tab" aria-selected="false" data-pane="3" data-i18n="v2.tab4">Your taste</button></div>
         </div>
+        <div class="walkpane" data-pane="0">
         <div class="walk">
             <figure class="walk-step">
                 <div class="phone"><img src="screenshots/wl-photo.png" alt="Photographing a restaurant wine list"></div>
@@ -692,26 +657,20 @@
                 <figcaption><span class="n">2</span> <span data-i18n="walk.wl2">Add pages, then analyze</span></figcaption>
             </figure>
             <figure class="walk-step">
-                <div class="phone"><img src="screenshots/wl-confirm.png" alt="Confirm scan and credit cost"></div>
-                <figcaption><span class="n">3</span> <span data-i18n="walk.wl3">Confirm &mdash; see the cost</span></figcaption>
-            </figure>
-            <figure class="walk-step">
                 <div class="phone"><img src="screenshots/wl-result.png" alt="Wine list results with prices and value labels"></div>
-                <figcaption><span class="n">4</span> <span data-i18n="walk.wl4">Every wine, instantly priced</span></figcaption>
+                <figcaption><span class="n">3</span> <span data-i18n="walk.wl4">Every wine, instantly priced</span></figcaption>
             </figure>
             <figure class="walk-step">
                 <div class="phone"><img src="screenshots/wl-sorting.png" alt="Sort by value, producer, and more"></div>
-                <figcaption><span class="n">5</span> <span data-i18n="walk.wl5">Sort by value, producer &amp; more</span></figcaption>
+                <figcaption><span class="n">4</span> <span data-i18n="walk.wl5">Sort by value, producer &amp; more</span></figcaption>
             </figure>
             <figure class="walk-step">
                 <div class="phone"><img src="screenshots/wl-details.png" alt="Full wine details with pricing and sommelier notes"></div>
-                <figcaption><span class="n">6</span> <span data-i18n="walk.wl6">Tap any wine for details</span></figcaption>
+                <figcaption><span class="n">5</span> <span data-i18n="walk.wl6">Tap any wine for details</span></figcaption>
             </figure>
         </div>
-
-        <div class="wrap" style="margin-top:32px;">
-            <h3 class="walk-title" data-i18n="walk.t2">Scanning a bottle</h3>
         </div>
+        <div class="walkpane" data-pane="1" hidden>
         <div class="walk">
             <figure class="walk-step">
                 <div class="phone"><img src="screenshots/bottle-photo.png" alt="Pointing the camera at a wine bottle label"></div>
@@ -722,26 +681,20 @@
                 <figcaption><span class="n">2</span> <span data-i18n="walk.bo2">Add bottles, then analyze</span></figcaption>
             </figure>
             <figure class="walk-step">
-                <div class="phone"><img src="screenshots/bottle-confirm.png" alt="Confirm scan and credit cost"></div>
-                <figcaption><span class="n">3</span> <span data-i18n="walk.bo3">Confirm &mdash; see the cost</span></figcaption>
-            </figure>
-            <figure class="walk-step">
                 <div class="phone"><img src="screenshots/bottle-details.png" alt="Instant wine profile with ratings and food pairings"></div>
-                <figcaption><span class="n">4</span> <span data-i18n="walk.bo4">Get an instant profile</span></figcaption>
+                <figcaption><span class="n">3</span> <span data-i18n="walk.bo4">Get an instant profile</span></figcaption>
             </figure>
             <figure class="walk-step">
                 <div class="phone"><img src="screenshots/bottle-more-info.png" alt="More Info quick tasting take"></div>
-                <figcaption><span class="n">5</span> <span data-i18n="walk.bo5">&ldquo;More Info&rdquo; for a quick take</span></figcaption>
+                <figcaption><span class="n">4</span> <span data-i18n="walk.bo5">&ldquo;More Info&rdquo; for a quick take</span></figcaption>
             </figure>
             <figure class="walk-step">
                 <div class="phone"><img src="screenshots/bottle-somm-notes.png" alt="Full sommelier notes on demand"></div>
-                <figcaption><span class="n">6</span> <span data-i18n="walk.bo6">Full sommelier notes on demand</span></figcaption>
+                <figcaption><span class="n">5</span> <span data-i18n="walk.bo6">Full sommelier notes on demand</span></figcaption>
             </figure>
         </div>
-
-        <div class="wrap" style="margin-top:32px;">
-            <h3 class="walk-title" data-i18n="walk.t3">Matching food to a wine list</h3>
         </div>
+        <div class="walkpane" data-pane="2" hidden>
         <div class="walk">
             <figure class="walk-step">
                 <div class="phone"><img src="screenshots/fp-info.png" alt="What a food pairing covers"></div>
@@ -776,10 +729,8 @@
                 <figcaption><span class="n">8</span> <span data-i18n="walk.fp8">Tap a card for the &ldquo;why&rdquo;</span></figcaption>
             </figure>
         </div>
-
-        <div class="wrap" style="margin-top:32px;">
-            <h3 class="walk-title" data-i18n="walk.t4">Finding your taste and sorting a list by it</h3>
         </div>
+        <div class="walkpane" data-pane="3" hidden>
         <div class="walk">
             <figure class="walk-step">
                 <div class="phone"><img src="screenshots/taste-colors.png" alt="Tasting game: choose the wine colors you drink"></div>
@@ -806,66 +757,22 @@
                 <figcaption><span class="n">6</span> <span data-i18n="walk.ta6">See why a wine matches</span></figcaption>
             </figure>
         </div>
-        <p class="walk-hint" data-i18n="walk.hint">&larr; swipe each row to see the full flow &rarr;</p>
-    </section>
-
-    <!-- ===== Secondary features ===== -->
-    <section>
-        <div class="wrap">
-            <p class="eyebrow" data-i18n="more.eyebrow">And more</p>
-            <h2 data-i18n="more.h2">Built for real wine moments</h2>
-            <div class="grid" style="margin-top:36px;">
-                <div class="mini">
-                    <div class="ic">&#128247;</div>
-                    <h4 data-i18n="more.m1h">Save &amp; rate</h4>
-                    <p data-i18n="more.m1p">Every scan is saved to your history. Rate the wines you try and build your own cellar of memories.</p>
-                </div>
-                <div class="mini">
-                    <div class="ic">&#128176;</div>
-                    <h4 data-i18n="more.m2h">Value finder</h4>
-                    <p data-i18n="more.m2p">Instantly see which wines on a list are fairly priced — and which carry a steep restaurant markup.</p>
-                </div>
-                <div class="mini">
-                    <div class="ic">&#127758;</div>
-                    <h4 data-i18n="more.m3h">11 languages</h4>
-                    <p data-i18n="more.m3p">PocSomm speaks your language, with wine terms kept in their original form.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== Languages ===== -->
-    <section class="alt">
-        <div class="wrap">
-            <p class="eyebrow" data-i18n="langs.eyebrow">Worldwide</p>
-            <h2 data-i18n="langs.h2">Available in 11 languages</h2>
-            <p class="section-sub" data-i18n="langs.sub">Wherever you travel, PocSomm travels with you.</p>
-            <div class="langs">
-                <span class="lang"><span class="flag">🇬🇧</span>English</span>
-                <span class="lang"><span class="flag">🇫🇷</span>Fran&ccedil;ais</span>
-                <span class="lang"><span class="flag">🇮🇹</span>Italiano</span>
-                <span class="lang"><span class="flag">🇪🇸</span>Espa&ntilde;ol</span>
-                <span class="lang"><span class="flag">🇩🇪</span>Deutsch</span>
-                <span class="lang"><span class="flag">🇵🇹</span>Portugu&ecirc;s</span>
-                <span class="lang"><span class="flag">🇯🇵</span>&#26085;&#26412;&#35486;</span>
-                <span class="lang"><span class="flag">🇨🇳</span>&#20013;&#25991;</span>
-                <span class="lang"><span class="flag">🇸🇪</span>Svenska</span>
-                <span class="lang"><span class="flag">🇳🇱</span>Nederlands</span>
-                <span class="lang"><span class="flag">🇰🇷</span>&#54620;&#44397;&#50612;</span>
-            </div>
-            <p class="section-sub" style="margin-top:32px;" data-i18n="langs.currency">Keep the app in your own language, then switch the currency &amp; market to match whatever country you&rsquo;re in &mdash; so every price estimate shows up in the local money you&rsquo;re actually paying.</p>
         </div>
     </section>
 
     <!-- ===== Pricing ===== -->
-    <section id="pricing">
+    <section id="pricing" class="alt">
         <div class="wrap">
             <p class="eyebrow" data-i18n="price.eyebrow">Simple &amp; fair</p>
-            <h2 data-i18n="price.h2">How pricing works</h2>
-            <div class="callout">
-                <p data-i18n="price.p1">PocSomm is <strong>free to download</strong> and comes with credits to get you started. Each scan uses a credit or two depending on its size.</p>
-                <p data-i18n="price.p2">Need more? Top up anytime with one-time <strong>credit packs</strong>. No subscription, no account, no surprises — and your remaining credits never expire.</p>
+            <h2 data-i18n="v2.price.h2">Free to start. Pay only for what you use.</h2>
+            <p class="section-sub" data-i18n="v2.price.sub">PocSomm comes with free credits. A scan uses a credit or two. Top up with a one-time pack: no subscription, and credits never expire.</p>
+            <div class="packs">
+                <div class="pack"><div class="nm" data-i18n="v2.p1">By the Glass</div><div class="cr" data-i18n="v2.c6">6 credits</div><div class="pr">$1.99</div></div>
+                <div class="pack"><div class="nm" data-i18n="v2.p2">Tasting Flight</div><div class="cr" data-i18n="v2.c20">20 credits</div><div class="pr">$4.99</div></div>
+                <div class="pack pop"><div class="tag" data-i18n="v2.pop">Most popular</div><div class="nm" data-i18n="v2.p3">Cellar Master</div><div class="cr" data-i18n="v2.c60">60 credits</div><div class="pr">$9.99</div></div>
+                <div class="pack"><div class="nm" data-i18n="v2.p4">Grand Cru</div><div class="cr" data-i18n="v2.c150">150 credits</div><div class="pr">$19.99</div></div>
             </div>
+            <p class="section-sub" style="margin-bottom:0;font-size:0.88rem" data-i18n="v2.price.note">US prices. Prices in other countries are set by the App Store.</p>
         </div>
     </section>
 
@@ -879,6 +786,22 @@
                 <p data-i18n="priv.p2">When AI analyzes something for you — a photo, an imported wine list, the dishes you picked, or a question — only that is sent to Google's Gemini service to produce the answer. It is never stored on our servers (we don't run any) and never sold. <strong>No ads, no cross-app tracking.</strong></p>
                 <p data-i18n="priv.link"><a href="/privacy-policy">Read the full Privacy Policy &rarr;</a></p>
             </div>
+        </div>
+    </section>
+
+    <!-- ===== Guides ===== -->
+    <section id="guides">
+        <div class="wrap">
+            <p class="eyebrow" data-i18n="gl.eyebrow">Free wine guides</p>
+            <h2 data-i18n="v2.g.h2">Order better, with or without the app</h2>
+            <p class="section-sub" data-i18n="v2.g.sub">Short, practical reads on restaurant wine prices.</p>
+            <div class="guidegrid">
+                <a class="guide" href="/wine-markup-calculator" data-i18n-href="/wine-markup-calculator"><b data-i18n="gl.calc">Wine markup calculator</b><span data-i18n="v2.g1">Enter the list price and the shop price, see the markup.</span></a>
+                <a class="guide" href="/how-much-do-restaurants-mark-up-wine" data-i18n-href="/how-much-do-restaurants-mark-up-wine"><b data-i18n="gl.markup">How much do restaurants mark up wine?</b><span data-i18n="v2.g2">What is normal, and what is too much.</span></a>
+                <a class="guide" href="/best-apps-to-scan-a-restaurant-wine-list" data-i18n-href="/best-apps-to-scan-a-restaurant-wine-list"><b data-i18n="gl.best">Best apps to scan a restaurant wine list (2026), compared</b><span data-i18n="v2.g3">How the main apps compare at the table.</span></a>
+                <a class="guide" href="/pocsomm-vs-vivino" data-i18n-href="/pocsomm-vs-vivino"><b data-i18n="gl.vivino">PocSomm vs Vivino for restaurant wine lists</b><span data-i18n="v2.g4">Which one fits a restaurant wine list.</span></a>
+            </div>
+            <p style="text-align:center;margin-top:22px"><a href="/guides" data-i18n-href="/guides" style="color:var(--burgundy-light);font-weight:600"><span data-i18n="nav.guides">Wine guides</span> &rarr;</a></p>
         </div>
     </section>
 
@@ -929,13 +852,6 @@
                     <p data-i18n="faq.a10">Not yet. PocSomm is on the App Store for iPhone (iOS 18 or later), in 11 languages. An Android version is in development.</p>
                 </details>
             </div>
-            <p class="eyebrow" style="margin-top:40px;" data-i18n="gl.eyebrow">Free wine guides</p>
-            <ul class="guide-links">
-                <li><a href="/wine-markup-calculator" data-i18n-href="/wine-markup-calculator" data-i18n="gl.calc">Wine markup calculator</a></li>
-                <li><a href="/how-much-do-restaurants-mark-up-wine" data-i18n-href="/how-much-do-restaurants-mark-up-wine" data-i18n="gl.markup">How much do restaurants mark up wine?</a></li>
-                <li><a href="/best-apps-to-scan-a-restaurant-wine-list" data-i18n-href="/best-apps-to-scan-a-restaurant-wine-list" data-i18n="gl.best">Best apps to scan a restaurant wine list (2026), compared</a></li>
-                <li><a href="/pocsomm-vs-vivino" data-i18n-href="/pocsomm-vs-vivino" data-i18n="gl.vivino">PocSomm vs Vivino for restaurant wine lists</a></li>
-            </ul>
         </div>
     </section>
 
@@ -968,6 +884,13 @@
         </div>
     </section>
 
+    <div class="cta-band">
+        <h2 data-i18n="v2.cta.h2">Bring a sommelier to dinner</h2>
+        <p data-i18n="v2.cta.p">Free to download, with credits to get you started.</p>
+        <div class="store-cta">
+                <a href="https://apps.apple.com/app/id6760143052" class="appstore-badge" target="_blank" rel="noopener"><img src="app-store-badge.svg" alt="Download on the App Store"></a>
+            </div>
+    </div>
     <footer>
         <p class="social">
             <a href="https://instagram.com/pocsomm" target="_blank" rel="noopener" aria-label="PocSomm on Instagram">
@@ -989,5 +912,12 @@
     </footer>
 
     <script src="i18n.js"></script>
+<script>
+/* Walkthrough tabs: show one flow at a time. */
+document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('.tabs button').forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false')});
+  document.querySelectorAll('.walkpane').forEach(function(p){p.hidden=p.dataset.pane!==b.dataset.pane});
+});});
+</script>
 </body>
 </html>
