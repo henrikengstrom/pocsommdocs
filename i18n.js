@@ -1238,6 +1238,10 @@
         nodes[i]._en = nodes[i].innerHTML;
     }
 
+    // Kept in step with the files on disk by tools/i18n_home.py (it fails if they differ).
+    var LOCAL_SHOT_LANGS = ["fr", "it", "es", "ja", "zh"];
+    var LOCAL_SHOTS = ["bottle-details", "fp-info", "taste-card", "taste-colors", "taste-foryou", "taste-profile", "taste-sort", "taste-why", "wl-best-values", "wl-details", "wl-result", "wl-sorting"];
+
     function apply(lang) {
         if (SUPPORTED.indexOf(lang) === -1) { lang = "en"; }
         var dict = I18N[lang] || null;
@@ -1256,6 +1260,17 @@
         for (var h = 0; h < hrefs.length; h++) {
             var base = hrefs[h].getAttribute("data-i18n-href");
             hrefs[h].setAttribute("href", lang === "en" ? base : "/" + lang + base);
+        }
+
+        // App screenshots exist per language for the screens listed in
+        // LOCAL_SHOTS (screenshots/<lang>/<name>.png); the rest stay English.
+        var imgs = document.querySelectorAll('img[src*="screenshots/"]');
+        for (var s = 0; s < imgs.length; s++) {
+            var m = /^(.*screenshots\/)(?:[a-z]{2}\/)?([a-z0-9-]+)\.png$/.exec(imgs[s].getAttribute("src"));
+            if (!m) { continue; }
+            var local = lang !== "en" && LOCAL_SHOT_LANGS.indexOf(lang) !== -1 && LOCAL_SHOTS.indexOf(m[2]) !== -1;
+            var want = m[1] + (local ? lang + "/" : "") + m[2] + ".png";
+            if (imgs[s].getAttribute("src") !== want) { imgs[s].setAttribute("src", want); }
         }
 
         for (var j = 0; j < nodes.length; j++) {

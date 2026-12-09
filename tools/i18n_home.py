@@ -92,7 +92,23 @@ def faq_data(s):
     return items
 
 
+def local_shots(code):
+    d = f"{ROOT}/screenshots/{code}"
+    return {f[:-4] for f in os.listdir(d) if f.endswith(".png")} if os.path.isdir(d) else set()
+
+
+def check_shot_list():
+    """i18n.js swaps images on the root page from its own list: it must match the files."""
+    js = open(f"{ROOT}/i18n.js", encoding="utf-8").read()
+    names = set(json.loads(re.search(r"var LOCAL_SHOTS = (\[.*?\]);", js).group(1)))
+    langs = json.loads(re.search(r"var LOCAL_SHOT_LANGS = (\[.*?\]);", js).group(1))
+    for code in langs:
+        if local_shots(code) != names:
+            raise SystemExit(f"screenshots/{code}/ does not match LOCAL_SHOTS in i18n.js: {sorted(local_shots(code) ^ names)}")
+
+
 def main():
+    check_shot_list()
     data = load_dicts()
     base = open(f"{ROOT}/index.html", encoding="utf-8").read()
     base = set_hreflang(base)
@@ -115,6 +131,10 @@ def main():
         # Files live at the site root.
         s = re.sub(r'(src|href)="(screenshots/|logo\.png|app-store-badge\.svg|about-team\.jpg|i18n\.js|privacy-policy|terms-of-service)',
                    lambda m: f'{m.group(1)}="/{m.group(2)}', s)
+        # App screenshots taken in this language (screenshots/<code>/<name>.png);
+        # screens without one keep the English image.
+        s = re.sub(r'src="/screenshots/([a-z0-9-]+)\.png"',
+                   lambda m: f'src="/screenshots/{code}/{m.group(1)}.png"' if m.group(1) in local_shots(code) else m.group(0), s)
         # FAQ structured data in the page's language.
         faq = faq_data(s)
 
