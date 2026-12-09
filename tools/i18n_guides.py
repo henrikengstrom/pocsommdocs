@@ -47,7 +47,12 @@ LANGS = [
 
 # Pages outside the guides that belong in the sitemap.
 OTHER_PAGES = [
-    ("/", "2026-11-17"),
+    ("/", "2026-12-08"),
+    ("/fr/", "2026-12-08"),
+    ("/it/", "2026-12-08"),
+    ("/es/", "2026-12-08"),
+    ("/ja/", "2026-12-08"),
+    ("/zh/", "2026-12-08"),
     ("/privacy-policy", "2026-11-12"),
     ("/terms-of-service", "2026-07-29"),
 ]
@@ -62,7 +67,7 @@ def url_for(code, slug):
 
 
 def home_for(code):
-    return "/" if code == "en" else f"/?lang={code}"
+    return "/" if code == "en" else f"/{code}/"
 
 
 def replace_block(s, name, content):
@@ -254,9 +259,9 @@ def main():
             s = replace_block(s, "LANGS", switcher)
 
             # Brand links go to the home page in this language.
-            s = re.sub(r'<a href="/(\?lang=[a-z]+)?"><img src="/logo.png"',
+            s = re.sub(r'<a href="/(\?lang=[a-z]+|[a-z]{2}/)?"><img src="/logo.png"',
                        f'<a href="{home_for(code)}"><img src="/logo.png"', s, count=1)
-            s = re.sub(r'<a href="/(\?lang=[a-z]+)?">PocSomm</a>\n        <span class="spacer">',
+            s = re.sub(r'<a href="/(\?lang=[a-z]+|[a-z]{2}/)?">PocSomm</a>\n        <span class="spacer">',
                        f'<a href="{home_for(code)}">PocSomm</a>\n        <span class="spacer">', s, count=1)
 
             s = add_guides_nav(s, code)

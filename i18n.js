@@ -1281,6 +1281,22 @@
         return "en";
     }
 
+    // /fr/, /it/ ... are real pages (tools/i18n_home.py) with the translated
+    // text already in the HTML, so search engines and AI assistants can read
+    // them. There the page's own language wins and the switcher navigates.
+    var staticLang = document.documentElement.getAttribute("data-static-lang");
+    if (staticLang) {
+        var sel = document.getElementById("langSelect");
+        if (sel) {
+            sel.value = staticLang;
+            sel.addEventListener("change", function () {
+                try { window.localStorage.setItem("pocsomm_lang", sel.value); } catch (e) {}
+                window.location.href = sel.value === "en" ? "/?lang=en" : "/" + sel.value + "/";
+            });
+        }
+        return;
+    }
+
     var current = pickInitial();
     apply(current);
 

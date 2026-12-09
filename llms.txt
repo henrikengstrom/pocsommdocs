@@ -12,7 +12,8 @@ in development).
   and every wine is identified and enriched with an estimated retail price, a
   value label (Great value / Fair price / High markup), its markup multiple
   (list price divided by retail, e.g. 2.4x), and critic ratings when
-  available. A Best Value sort ranks the whole list from the lowest markup
+  available. "Best values on this list" picks out the lowest markups, and
+  a Best Value sort ranks the whole list from the lowest markup
   to the highest, and color filters narrow it to reds, whites, rosé or
   sparkling. By-the-glass and by-the-bottle entries are told apart.
 - Bottle scanning: point the camera at a label for an instant plain-language
@@ -54,6 +55,7 @@ in development).
 ## Pages
 
 - [Home](https://pocsomm.com/): product overview, features, screenshots, FAQ
+- The home page is also available in French, Italian, Spanish, Japanese and Chinese: https://pocsomm.com/fr/, /it/, /es/, /ja/ and /zh/.
 - [Wine guides](https://pocsomm.com/guides): index of all guides and tools below
 - [Wine markup calculator](https://pocsomm.com/wine-markup-calculator): free tool; enter the restaurant price and the shop price of a bottle or glass to get the markup and a verdict (1.75x or less great value, 1.75x-3x fair price, 3x or more high markup)
 - [How much do restaurants mark up wine?](https://pocsomm.com/how-much-do-restaurants-mark-up-wine): sourced guide to typical restaurant wine markups, by the glass and by the bottle

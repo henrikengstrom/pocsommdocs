@@ -6,6 +6,15 @@
     <title>PocSomm: Wine Pairing &amp; Prices · Restaurant Wine List Value</title>
     <meta name="description" content="PocSomm is an iPhone app that scans a restaurant wine list and shows every wine's estimated retail price, a value verdict (great value, fair price or high markup), critic ratings and food pairings, with no account and no subscription.">
     <link rel="canonical" href="https://pocsomm.com/">
+    <!-- HREFLANG:BEGIN -->
+    <link rel="alternate" hreflang="en" href="https://pocsomm.com/">
+    <link rel="alternate" hreflang="fr" href="https://pocsomm.com/fr/">
+    <link rel="alternate" hreflang="it" href="https://pocsomm.com/it/">
+    <link rel="alternate" hreflang="es" href="https://pocsomm.com/es/">
+    <link rel="alternate" hreflang="ja" href="https://pocsomm.com/ja/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://pocsomm.com/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://pocsomm.com/">
+    <!-- HREFLANG:END -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="PocSomm">
     <meta property="og:url" content="https://pocsomm.com/">
@@ -86,6 +95,8 @@
           },
           "featureList": [
             "Scan a restaurant wine list: estimated retail price, markup multiple, value verdict and critic ratings for every wine",
+            "Best values on this list: the wines with the lowest markup are picked out automatically",
+            "Taste profile: a short tasting game finds your wine style; any scanned list can be sorted For You, with the match percentage and the reason for each wine",
         "Best Value sort: rank the whole wine list from the lowest markup to the highest, filterable by color",
             "Import a wine list from a PDF, photos or a link before you go",
             "Food pairing: rank a whole wine list against the dishes your table ordered",
@@ -512,6 +523,17 @@
         .guide b { display: block; color: var(--burgundy); font-size: 1rem; line-height: 1.3; margin-bottom: 6px; }
         .guide span { color: var(--muted); font-size: 0.88rem; }
         @media (max-width: 860px) { .guidegrid { grid-template-columns: 1fr; } }
+        .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+        .allfeat { max-width: 760px; margin: 44px auto 0; }
+        .allfeat > h3 { text-align: center; color: var(--burgundy); font-size: 1.2rem; margin-bottom: 16px; }
+        .allfeat .fd { padding-bottom: 16px; }
+        .allfeat .fd h4 { color: var(--burgundy); font-size: 1.02rem; margin-bottom: 6px; }
+        .allfeat .fd p { padding: 0 0 8px; }
+        .allfeat .fd ul { list-style: none; margin: 4px 0 0; }
+        .allfeat .fd li { color: #4A4A4A; font-size: 0.93rem; padding-left: 20px; position: relative; margin-bottom: 5px; }
+        .allfeat .fd li::before { content: "\25CF"; color: var(--gold); position: absolute; left: 0; font-size: 0.65rem; top: 5px; }
+        .allfeat .langs { justify-content: flex-start; margin: 0 0 12px; }
+        .hero2 .android-soon { font-size: 0.88rem; color: var(--burgundy-light); font-weight: 600; margin-top: 12px; }
         .cta-band { text-align: center; padding: 56px 24px; background: linear-gradient(160deg, #8F1A33, #5A0A1E); }
         .cta-band h2 { color: #fff; font-family: "New York", "Iowan Old Style", Georgia, serif; }
         .cta-band p { color: #E9CFA0; margin-bottom: 22px; }
@@ -557,11 +579,12 @@
     <!-- ===== Hero ===== -->
     <header class="hero2" id="top">
         <div>
-            <h1><span class="brandline">PocSomm · <span data-i18n="hero.tagline">Wine Pairing &amp; Prices</span></span><span data-i18n="v2.h1">Know which bottle is worth it, before you order.</span></h1>
+            <h1><span class="brandline">PocSomm · <span data-i18n="hero.tagline">Wine Pairing &amp; Prices</span><span class="vh">: </span></span><span data-i18n="v2.h1">Know which bottle is worth it, before you order.</span></h1>
             <p class="lede" data-i18n="v2.lede">Point your iPhone at a restaurant wine list. PocSomm shows what every wine costs in a shop, which ones are fairly priced, and which suit your taste and your meal.</p>
             <div class="store-cta">
                 <a href="https://apps.apple.com/app/id6760143052" class="appstore-badge" target="_blank" rel="noopener"><img src="app-store-badge.svg" alt="Download on the App Store"></a>
             </div>
+            <p class="android-soon" data-i18n="hero.androidSoon">Soon available on Android</p>
             <div class="assure"><span data-i18n="v2.a1">Free to start</span><span data-i18n="v2.a2">No account</span><span data-i18n="v2.a3">No subscription</span></div>
         </div>
         <div class="duo" aria-hidden="true">
@@ -608,6 +631,95 @@
                 <div class="mini"><div class="ic">&#128196;</div><h4 data-i18n="v2.m2h">Plan ahead</h4><p data-i18n="v2.m2p">Import a restaurant's list as a PDF, photos or a link before you go.</p></div>
                 <div class="mini"><div class="ic">&#128172;</div><h4>Ask PocSomm</h4><p data-i18n="v2.m3p">Describe tonight's dish or paste a recipe link and get wine suggestions.</p></div>
                 <div class="mini"><div class="ic">&#127815;</div><h4 data-i18n="v2.m4h">Grape encyclopedia</h4><p data-i18n="v2.m4p">Body, acidity and flavors for hundreds of grape varieties.</p></div>
+            </div>
+            <div class="allfeat">
+                <h3 data-i18n="feat.h2">Everything a sommelier does, in your pocket</h3>
+                <details><summary data-i18n="wl.kicker">Scan a wine list</summary>
+                    <div class="fd"><h4 data-i18n="wl.h">See the smart picks before you order</h4>
+                    <p data-i18n="wl.p">Snap any restaurant wine list and PocSomm prices every bottle for you.</p>
+                    <ul>
+                        <li data-i18n="wl.li1">Estimated retail price for each wine</li>
+                        <li data-i18n="wl.li2">Value labels: Great value, Fair price, or High markup</li>
+                        <li data-i18n="wl.li3">Critic ratings when available</li>
+                        <li data-i18n="wl.li4">Knows the difference between by-the-glass and by-the-bottle</li>
+                    </ul></div>
+                </details>
+                <details><summary data-i18n="bo.kicker">Scan a bottle</summary>
+                    <div class="fd"><h4 data-i18n="bo.h">Know any bottle at a glance</h4>
+                    <p data-i18n="bo.p">Point your camera at a label for an instant, plain-language profile of how the wine tastes and what to eat with it.</p>
+                    <ul>
+                        <li data-i18n="bo.li1">Quick tasting snapshot — flavor, body, and feel</li>
+                        <li data-i18n="bo.li2">Tap for full sommelier notes: nose, palate, finish</li>
+                        <li data-i18n="bo.li3">Serving temperature, decanting, and cellaring tips</li>
+                    </ul></div>
+                </details>
+                <details><summary data-i18n="fp.kicker">Food pairing</summary>
+                    <div class="fd"><h4 data-i18n="fp.h">Match the wine to your meal</h4>
+                    <p data-i18n="fp.p">Photograph the menu, choose your dishes, then scan the wine list. PocSomm ranks every wine by how well it pairs with what you're eating.</p>
+                    <ul>
+                        <li data-i18n="fp.li1">A clear match percentage for each wine</li>
+                        <li data-i18n="fp.li2">The reasoning behind every pairing</li>
+                        <li data-i18n="fp.li3">Works across the whole table's order</li>
+                    </ul></div>
+                </details>
+                <details><summary data-i18n="imp.kicker">Import a wine list</summary>
+                    <div class="fd"><h4 data-i18n="imp.h">Study the list before you go</h4>
+                    <p data-i18n="imp.p">Going somewhere special? Import the restaurant&rsquo;s wine list in advance and arrive already knowing the smart picks.</p>
+                    <ul>
+                        <li data-i18n="imp.li1">Upload a PDF or photos, or paste a link to the list</li>
+                        <li data-i18n="imp.li2">Same retail prices, value labels, and ratings as a live scan</li>
+                        <li data-i18n="imp.li3">Add more pages anytime &mdash; everything merges into one list</li>
+                    </ul></div>
+                </details>
+                <details><summary data-i18n="ask.kicker">Ask PocSomm</summary>
+                    <div class="fd"><h4 data-i18n="ask.h">A sommelier on call</h4>
+                    <p data-i18n="ask.p">Tell PocSomm what you&rsquo;re eating and get wine suggestions, or dive into the built-in grape encyclopedia.</p>
+                    <ul>
+                        <li data-i18n="ask.li1">Pairing by dish &mdash; &ldquo;We&rsquo;re having rib-eye tonight, what should we pour?&rdquo;</li>
+                        <li data-i18n="ask.liRecipe">Cooking at home? Paste a recipe link and get wines matched to the actual dish</li>
+                        <li data-i18n="ask.li2">Popular picks plus a few adventurous, off-the-beaten-path ideas</li>
+                        <li data-i18n="ask.li3">Grape profiles: flavors, key regions, and classic pairings</li>
+                    </ul></div>
+                </details>
+                <details><summary data-i18n="taste.kicker">Taste profile</summary>
+                    <div class="fd"><h4 data-i18n="taste.h">Wine lists sorted by your taste</h4>
+                    <p data-i18n="taste.p">Play a quick tasting game and PocSomm learns your wine style. Then sort any wine list you scan by how well each wine fits your taste.</p>
+                    <ul>
+                        <li data-i18n="taste.li1">A two-minute tasting game: say what you love, what&rsquo;s fine and what&rsquo;s not for you</li>
+                        <li data-i18n="taste.li2">Choose the <strong>For You</strong> sort and the wines closest to your taste move to the top, marked &ldquo;Your Style&rdquo;</li>
+                        <li data-i18n="taste.li5">Tap &ldquo;Why this match?&rdquo; for the match percentage and the reason</li>
+                        <li data-i18n="taste.li3">Bottle scans, food pairing and Ask PocSomm take your taste into account</li>
+                        <li data-i18n="taste.li4">Stored on your device; view, edit or reset it in Settings</li>
+                    </ul></div>
+                </details>
+                <details><summary data-i18n="set.kicker">Made for you</summary>
+                    <div class="fd"><h4 data-i18n="set.h">Tuned to where you&rsquo;re drinking</h4>
+                    <p data-i18n="set.p">Set your language and your local currency &amp; market so every price estimate makes sense in your world &mdash; &ldquo;350&rdquo; means something very different in USD than in SEK.</p>
+                    <ul>
+                        <li data-i18n="set.li1">11 languages, switchable any time</li>
+                        <li data-i18n="set.li2">Currency &amp; market for accurate local retail prices</li>
+                        <li data-i18n="set.li3">Dial in your own value thresholds &mdash; what counts as a great deal vs. a steep markup</li>
+                        <li data-i18n="set.li4">Pick a 1&ndash;5, 1&ndash;10, or 1&ndash;20 rating scale</li>
+                    </ul></div>
+                </details>
+                <details><summary data-i18n="more.m1h">Save &amp; rate</summary>
+                    <div class="fd"><p data-i18n="more.m1p">Every scan is saved to your history. Rate the wines you try and build your own cellar of memories.</p></div>
+                </details>
+                <details><summary data-i18n="langs.h2">Available in 11 languages</summary>
+                    <div class="fd"><div class="langs">
+<span class="lang"><span class="flag">🇬🇧</span>English</span>
+<span class="lang"><span class="flag">🇫🇷</span>Fran&ccedil;ais</span>
+<span class="lang"><span class="flag">🇮🇹</span>Italiano</span>
+<span class="lang"><span class="flag">🇪🇸</span>Espa&ntilde;ol</span>
+<span class="lang"><span class="flag">🇩🇪</span>Deutsch</span>
+<span class="lang"><span class="flag">🇵🇹</span>Portugu&ecirc;s</span>
+<span class="lang"><span class="flag">🇯🇵</span>&#26085;&#26412;&#35486;</span>
+<span class="lang"><span class="flag">🇨🇳</span>&#20013;&#25991;</span>
+<span class="lang"><span class="flag">🇸🇪</span>Svenska</span>
+<span class="lang"><span class="flag">🇳🇱</span>Nederlands</span>
+<span class="lang"><span class="flag">🇰🇷</span>&#54620;&#44397;&#50612;</span>
+</div><p  data-i18n="langs.currency">Keep the app in your own language, then switch the currency &amp; market to match whatever country you&rsquo;re in &mdash; so every price estimate shows up in the local money you&rsquo;re actually paying.</p></div>
+                </details>
             </div>
         </div>
     </section>
